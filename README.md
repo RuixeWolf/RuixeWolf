@@ -4,13 +4,13 @@
 
 Arctic wolf who writes code · 写代码的北极狼 · Un loup blanc de l'Arctique qui écrit du code.
 
-I build full-stack web apps and developer tools in TypeScript. I use AI coding agents to plan changes, implement features, and verify them end to end.
+I build full-stack web applications and developer tools with TypeScript. I integrate AI coding agents into my development workflow, from planning and implementation to testing and verification.
+
+[![Blog](https://img.shields.io/badge/Blog-blog.ruixe.net-2E5984?style=flat-square)](https://blog.ruixe.net)
 
 **🤝 Open to remote full-stack engineering roles and open-source collaboration.**
 
-[![Email](https://img.shields.io/badge/Email-195E79?style=flat-square)](mailto:RuixeWolf@outlook.com)
-[![Blog in English](https://img.shields.io/badge/Blog-English-315D85?style=flat-square)](https://blog.ruixe.net/en)
-[![中文博客](https://img.shields.io/badge/Blog-%E4%B8%AD%E6%96%87-315D85?style=flat-square)](https://blog.ruixe.net/zh)
+[![Email](https://img.shields.io/badge/Email-RuixeWolf%40outlook.com-195E79?style=flat-square)](mailto:RuixeWolf@outlook.com)
 
 ## 🛠️ Tech stack
 
@@ -37,9 +37,9 @@ I build full-stack web apps and developer tools in TypeScript. I use AI coding a
 
 ## 📦 Selected projects
 
+- 🌐 [Ruixe Blog](https://github.com/RuixeWolf/ruixe-blog) — My bilingual Next.js blog, with English and Chinese posts stored as MDX files.
 - 🔌 [Modbus Simulator](https://github.com/RuixeWolf/modbus-simulator) — A Modbus TCP and RTU simulator with a live web dashboard and an Agent Skill for automated testing.
 - 🧪 [Node NI-VISA](https://github.com/RuixeWolf/node-ni-visa) — Node.js bindings for controlling test and measurement instruments through NI-VISA.
-- 🌐 [Ruixe Blog](https://github.com/RuixeWolf/ruixe-blog) — My bilingual Next.js blog, with English and Chinese posts stored as MDX files.
 
 ## 📝 Selected writing
 
